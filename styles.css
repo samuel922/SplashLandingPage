@@ -1,0 +1,230 @@
+* , *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* 
+- color-primary-light - #3d7a7c
+color-primary-dark - #073d44
+
+*/
+
+/* Typography */
+
+body {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    background: #EAEFEF;
+    min-height: 100vh;
+    padding: 1.5625em;
+}
+
+
+h2 {
+    font-size: 2vw;
+    color: white;
+}
+
+/* Utility classes */
+.bg-primary {
+    background: #073d44;
+    color: white;
+}
+
+.bg-white {
+    background: #fff;
+}
+
+/* Layout */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1024px;
+    margin: 2em auto;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.sign-section {
+    background: #fff;
+    padding: 1.125em 3.25em;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-input {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2em;
+}
+
+.input,
+button ,
+input{
+    width: 100%;
+}
+
+button,
+.input {
+    padding: 0.6em 1.2em;
+    border-radius: 4px;
+}
+
+.btn {
+    border: none;
+    cursor: pointer;
+}
+
+.signin-btn {
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.signin-btn:hover {
+    background: #3d7a7c;
+}
+
+.input {
+    border: 1px solid #073d44;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+}
+
+.input i {
+    color: #073d44;
+}
+
+input {
+    border: none;
+    height: 100%;
+}
+
+input:focus {
+    outline: none;
+}
+
+a,.forgot
+{
+    text-decoration: none;
+    color: #073d44;
+}
+
+.forgot {
+    align-self: flex-end;
+}
+
+.divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #828486;
+    margin: 0.8em 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #828486;
+}
+
+.divider span {
+    margin: 0 0.625em;
+}
+
+.signup-text {
+    align-self: center;
+}
+
+.info-section {
+    display: none;
+    background: linear-gradient(#3d7a7c, #073d44);
+    color: white;
+    position: relative;
+}
+
+.info-text {
+    margin-bottom: 0.5em;
+}
+
+
+.follow-us {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    position: absolute;
+    bottom: 40px
+}
+
+.follow-us h3 {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-right: 0.625em;
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    /* justify-content: center; */
+}
+
+.follow-us h3::after {
+    content: "";
+    border-bottom: 1px solid #828486;
+    height: 1px;
+    width: 200px;
+
+}
+
+.social-icons i {
+    font-size: 1em;
+}
+
+/* Media queries */
+@media (min-width: 768px) {
+  
+    .card {
+        flex-direction: row;
+        min-height: 500px;
+    }
+    .sign-section,
+    .info-section {
+        flex: 1 220px;
+    }
+
+    .sign-section {
+        margin-top: 0;
+    }
+
+    .info-section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 1.25em;
+    }
+
+    
+}
